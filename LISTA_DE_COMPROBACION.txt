@@ -1,0 +1,10 @@
+NEOMONITOR PÚBLICO 2.0
+
+[ ] Descomprimir el ZIP
+[ ] Subir el contenido de la carpeta a GitHub
+[ ] Crear el servicio en Render
+[ ] Esperar estado Live
+[ ] Abrir la dirección HTTPS en el instructor
+[ ] Crear sesión
+[ ] Escanear QR desde el segundo dispositivo
+[ ] Pulsar Activar sonido
